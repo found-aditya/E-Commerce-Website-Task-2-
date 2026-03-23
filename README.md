@@ -1,4 +1,4 @@
- E-Commerce-Website-Task-2
+ E-Commerce-Website-Task
 Concept: "Gym Supplements Store".
 Built a modern e-commerce front-end with:
   - Product listings & categories  
